@@ -90,17 +90,17 @@ Ensure that ROS2 is properly connected on the network. Test the sub-pub on topic
 
 2. Run the following commands on the robot machine in separate terminals:
 
-    - Start the robot:
+    - **Terminal 1: Start the robot:**
         ```bash
         ros2 launch nbt_bot launch_robot.launch.py
         ```
 
-    - Start the LIDAR:
+    - **Terminal 2: Start the LIDAR:**
         ```bash
         ros2 run rplidar_ros rplidar_composition --ros-args -p serial_port:=/dev/ttyUSB0 -p serial_baudrate:=460800 -p frame_id:=laser_frame -p angle_compensate:=true -p scan_mode:=Standard
         ```
 
-    - Start the camera:
+    - **Terminal 3: Start the camera:**
         ```bash
         ros2 launch nbt_bot camera.launch.py
         ```
@@ -127,11 +127,27 @@ Ensure that ROS2 is properly connected on the network. Test the sub-pub on topic
     ros2 run teleop_twist_keyboard teleop_twist_keyboard --ros-args -r /cmd_vel:=/diff_cont/cmd_vel_unstamped
     ```
 
-5. Start navigation (Nav2):
+## Navigation (Nav2)
+
+To start navigation, open multiple terminals on the development machine and run the following commands:
+
+- **Terminal 1: Start Map Server**
     ```bash
     ros2 run nav2_map_server map_server --ros-args -p yaml_filename:=test.yaml -p use_sim_time:=false
+    ```
+
+- **Terminal 2: Start Lifecycle Manager**
+    ```bash
     ros2 run nav2_util lifecycle_bringup map_server
+    ```
+
+- **Terminal 3: Start Localization**
+    ```bash
     ros2 launch nav2_bringup localization_launch.py map:=./test.yaml use_sim_time:=false
+    ```
+
+- **Terminal 4: Start Navigation**
+    ```bash
     ros2 launch nav2_bringup navigation_launch.py use_sim_time:=false
     ```
 
