@@ -8,8 +8,6 @@ This repository provides the setup and configuration for the Make Way Bot using 
 - ROS 2 Humble
 
 ## Software
-- Ubuntu 22.04
-- ROS2 Humble
 - Python & C++
 - arduino IDE
 - VSCode
