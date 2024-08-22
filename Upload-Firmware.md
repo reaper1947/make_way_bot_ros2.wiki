@@ -8,7 +8,7 @@ The ROSArduinoBridge is a project that enables communication between ROS (Robot 
 
 - **Arduino Board:** Arduino UNO R3 or Arduino Nano is recommended.
 - **Arduino IDE:** Ensure you have the Arduino IDE installed.
-- **ROS (Robot Operating System):** Compatible with ROS Noetic or ROS 2.
+- **ROS (Robot Operating System):** Compatible with  ROS 2.
 
 ## Installation
 
