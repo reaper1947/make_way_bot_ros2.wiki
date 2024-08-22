@@ -20,6 +20,9 @@ This repository provides the setup and configuration for the Make Way Bot using 
 - Motor drive L298N
 - Toggle switch 
 - IMU MPU6050
+- USB Camera Razer KIYO
+- JoyStick Logitech gamepad F310
+
 
 ## Installation
 
