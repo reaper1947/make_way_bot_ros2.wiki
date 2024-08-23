@@ -128,6 +128,11 @@ Ensure that ROS2 is properly connected on the network. Test the sub-pub on topic
     ```bash
     ros2 launch slam_toolbox online_async_launch.py slam_params_file:=./src/nbt_bot/config/mapper_params_online_async.yaml use_sim_time:=false
     ```
+   if you use ROS FOXY  
+    ```bash
+    ros2 launch slam_toolbox online_async_launch.py params_file:=./src/nbt_bot/config/mapper_params_online_async.yaml use_sim_time:=false
+    ```
+
 
 2. Launch RViz2 to monitor and command:
     ```bash
